@@ -5,7 +5,11 @@ info:
 
 http:
   method: GET
-  url: afdsddssdsf
+  url: afdsddssdsf?2udioco=123
+  params:
+    - name: 2udioco
+      value: "123"
+      type: query
   auth: inherit
 
 settings:
